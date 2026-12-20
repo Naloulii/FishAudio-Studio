@@ -2,7 +2,7 @@
 
 Application web de synthèse vocale (TTS), montage multi-voix, mixage audio et doublage vidéo basée sur l'API **Fish Audio** (modèle gratuit par défaut : `s2.1-pro-free`).
 
-Le serveur **Node.js** (`web/server.js`, zéro dépendance) sert l'interface web et fait office de proxy CORS (`/api/tts`) vers `api.fish.audio`.
+Le serveur **Node.js** (`server.js`, zéro dépendance) sert l'interface web et fait office de proxy CORS (`/api/tts`) vers `api.fish.audio`.
 
 ---
 
@@ -11,7 +11,7 @@ Le serveur **Node.js** (`web/server.js`, zéro dépendance) sert l'interface web
 - **Backend / App complète (Render)** : [`https://fishaudio-studio.onrender.com`](https://fishaudio-studio.onrender.com)
   - Render exécute le serveur Node.js (`npm start`), héberge l'interface web et gère le proxy `POST /api/tts` ainsi que le health check `GET /health`.
 - **Frontend via GitHub Pages** :
-  - L'interface statique (`web/`) peut être publiée sur GitHub Pages, tandis que Render continue d'exécuter le serveur/proxy backend (`https://fishaudio-studio.onrender.com`).
+  - L'interface statique (`index.html` à la racine) peut être publiée sur GitHub Pages, tandis que Render continue d'exécuter le serveur/proxy backend (`https://fishaudio-studio.onrender.com`).
 
 ---
 

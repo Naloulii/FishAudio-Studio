@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "Serveur Node.js zéro dépendance pour Fish Audio Studio Web",
-  "main": "web/server.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node web/server.js"
+    "start": "node server.js"
   },
   "engines": {
     "node": ">=18"
